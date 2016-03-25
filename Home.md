@@ -3,7 +3,7 @@ This .NET library offers Linear-Chain Conditional Random Fields implementations.
 In order to use the library, create a concrete descendant of either abstract class specifying the arguments needed by its base constructor. Then train the Conditional Random Field using either `OnlineTrain` or `OfflineTrain` methods. You can save and load the trained Conditional Random Field using standard .NET serialization of the concrete descendant, which must also be serializable. Sequence predictions can then be performed using method `GetSequenceEvaluator` which takes the input of type `I` as its argument. The returned `LinearChainCRF<I, T>.SequenceEvaluator` offers properties and methods which provide the predicted sequence and statistical figures.
 
 In general, these implementations follow the notes of Charles Elkan's
-["Log-Linear Models and Conditional Random Fields"](http://cseweb.ucsd.edu/~elkan/250B/loglinearCRFs.pdf)
+["Log-Linear Models and Conditional Random Fields"](http://www.cs.columbia.edu/~smaskey/CS6998-0412/supportmaterial/cikmtutorial.pdf)
 with own corrections included, combined with forward and backward vectors scaling for arithmetic 
 robustness as described in Rabiner's 
 ["A tutorial on hidden markov models and selected apllications in speech recognition"]
